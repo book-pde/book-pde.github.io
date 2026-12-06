@@ -50,7 +50,7 @@ $$
 \forall \alpha = (\alpha_1, \ldots, \alpha_n),\ \forall \beta = (\beta_1, \ldots, \beta_n): \quad x^\beta D^\alpha \varphi_k \to x^\beta D^\alpha \varphi \quad \text{равномерно в } \mathbb{R}^n
 $$
 
-**Пространство $\mathcal{S}$ с такой топологией** называется **основным пространством $\mathcal{S}$** (**пространство Лорана Шварца**).
+**Пространство $\mathcal{S}$ с такой топологией** называется **основным пространством $\mathcal{S}$** (**пространство Шварца**).
 
 
 ### 2.5. Согласованность со сходимостью в $\mathcal{D}$ (согласованность топологий)
@@ -58,7 +58,7 @@ $$
 
 **Доказательство**. Пусть $\varphi_k \to \varphi$ в $\mathcal{D}$, тогда:
 
-1) $\exists K, \  \exists  R > 0$: $\operatorname{supp} \varphi_k \subset B_R(p)$ $\forall k > K$
+1) $\exists R > 0$: $\operatorname{supp} \varphi_k \subset B_R(p)$ $\forall k$ 
 
 2) $\forall \alpha = (\alpha_1, \ldots, \alpha_n)$: $D^\alpha \varphi_k \to D^\alpha \varphi$ равномерно в $B_R(p)$
 

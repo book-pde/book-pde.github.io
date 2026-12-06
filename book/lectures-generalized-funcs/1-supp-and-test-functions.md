@@ -31,13 +31,13 @@ $$
 Возьмем функцию-шапочку ш(x) (обозначим русской буквой **ш**) с центром в точке х.
 
 ```{figure} ../images/generalized-funcs/supp_and_o.png
-:label: fig-supp-of-hat
+:label: fig-supp-and-o
 :alt: носитель и нулевое множество функции-шапочки
 :width: 60%
 ```
-$\operatorname{supp} ш = B_R(x)$ — носитель функции "ш" сосредоточен в шарике $B_R(x)$.
+$\operatorname{supp} ш = \overline{B_R(x)}$ — носитель функции "ш" сосредоточен в шарике $\overline{B_R(x)}$.
 
-$O_ш = \mathbb{R}^n \setminus \operatorname{supp} \varphi \quad \text{(открытое множество)}$ - нулевое множество функции "ш".
+$O_ш = \mathbb{R}^n \setminus \operatorname{supp} ш \quad \text{(открытое множество)}$ - нулевое множество функции "ш".
 
 
 ### 1.2. Пространство $\mathcal{D}(\mathbb{R}^n)$
