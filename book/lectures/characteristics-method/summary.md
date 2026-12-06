@@ -12,3 +12,17 @@ authors:
 - Квазилинейным УРЧП первого порядка (например, уравнение Бюргерса, скалярные законы сохранения)
 
 Метод **не** применим непосредственно к полностью нелинейным уравнениям, таким как уравнение Гамильтона–Якоби $u_t - |\nabla u|^2 = 0$, где член наивысшего порядка сам по себе нелинеен (а не просто умножен на нелинейный коэффициент).
+
+[1. Пространства основных и обобщённых функций](/book/common-theory/generalized-functions-common/1-spaces-and-distributions.md)
+
+[2. Операции над обобщенными функциями](/book/common-theory/generalized-functions-common/2-operations.md)
+
+[3. Тензорное произведение и свёртка](/book/common-theory/generalized-functions-common/3-tensor-product-and-convolution.md)
+
+[4. Преобразование Фурье](/book/common-theory/generalized-functions-common/4-fourier-transform.md)
+
+[5. Уравнения в пространстве обобщённых функций](/book/common-theory/generalized-functions-common/5-equations.md)
+
+[6. Фундаментальные решения дифференциальных операторов](/book/common-theory/generalized-functions-common/6-fundamental-solutions.md)
+
+[7. Важные формулы и тождества](/book/common-theory/generalized-functions-common/7-formula-reference.md)
