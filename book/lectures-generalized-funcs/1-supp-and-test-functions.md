@@ -89,12 +89,20 @@ $$
 $$
 
 ```{figure} ../images/generalized-funcs/chi-2eps.png
-:label: fig-supp-of-hat
+:label: fig-chi-of-2eps
 :alt: [График: ступенчатая функция, равная 1 на $[-2\varepsilon, 2\varepsilon]$ и 0 вне этого интервала]
 :width: 60%
 ```
+Возьмём $w_\varepsilon(x) \in \mathcal{D}(\mathbb{R}^1)$ — «шапочку»:
+гладкую финитную функцию со свойствами
 
-Возьмём $w_\varepsilon(x) \in \mathcal{D}(\mathbb{R}^1)$ — «шапочку» (гладкую финитную функцию).
+$$
+w_\varepsilon(x) \ge 0,\qquad \operatorname{supp} w_\varepsilon \subseteq [-\varepsilon,\varepsilon],\qquad \int_{-\infty}^{\infty} w_\varepsilon(x)\,dx = 1.
+$$
+
+(нормировка $\int w_\varepsilon\,dx = 1$ входит в определение шапочки как
+усредняющего ядра, поэтому в условии задачи 6.2 она не повторяется.)
+
 
 ```{figure} ../images/generalized-funcs/bump-eps.png
 :label: fig-supp-of-hat

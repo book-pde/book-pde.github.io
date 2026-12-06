@@ -86,7 +86,7 @@ $$
 $\square$
 
 
-### 2.4. Утверждение о плотности вложения $\mathcal{D} \subset \mathcal{S}$
+### 2.6. Утверждение о плотности вложения $\mathcal{D} \subset \mathcal{S}$
 
 **Утверждение**. $\mathcal{D} \subset \mathcal{S}$ плотно (относительно топологии в $\mathcal{S}$)
 
