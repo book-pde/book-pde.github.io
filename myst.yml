@@ -72,11 +72,13 @@ project:
               children:
                 - file: book/lectures/inequalities/01-comparison-inequality.md
 
-           # ---- Part 3 ----
-        - file: book/lectures-gen-funcs/summary.md
+        # ---- Part 3 ----
+        - file: book/lectures-generalized-funcs/summary.md
           title: 'Лекции В.О.Медведева по обобщенным функциям'
           children:                      
-            - file: book/common-theory/generalized-funcs-course/gen-funcs-course.md  
+            - file: book/lectures-generalized-funcs/1-supp-and-test-functions.md  
+            - file: book/lectures-generalized-funcs/3-schwartz-space.md  
+            - file: book/lectures-generalized-funcs/3-seminar.md
 
     - file: book/about.md
       title: "Кто мы?"
