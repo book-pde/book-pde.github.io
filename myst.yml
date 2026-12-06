@@ -38,13 +38,17 @@ project:
               file: book/common-theory/green-functions.md
             - title: Функция Грина для волнового уравнения
               file: book/common-theory/green-functions-wave.md
-            - title: Обобщённые функции
+              
+            - file: book/common-theory/generalized-functions-common/summary.md  
+              title: Обобщённые функции              
               children:
-              - file: book/common-theory/generalized-funcs-course/course-medvedev.md  
-              - file: book/common-theory/generalized-funcs-course/gen-funcs-summary.md  
-
-
-        
+                - file: book/common-theory/generalized-functions-common/1-spaces-and-distributions.md
+                - file: book/common-theory/generalized-functions-common/2-operations.md
+                - file: book/common-theory/generalized-functions-common/3-tensor-product-and-convolution.md
+                - file: book/common-theory/generalized-functions-common/4-fourier-transform.md
+                - file: book/common-theory/generalized-functions-common/5-equations.md
+                - file: book/common-theory/generalized-functions-common/6-fundamental-solutions.md
+                - file: book/common-theory/generalized-functions-common/7-formula-reference.md
  
         # ---- Part 2 ----
         - file: book/lectures/summary.md
@@ -67,6 +71,13 @@ project:
               title: 'Некоторые неравенства связанные с УрЧП'
               children:
                 - file: book/lectures/inequalities/01-comparison-inequality.md
+
+           # ---- Part 3 ----
+        - file: book/lectures-gen-funcs/summary.md
+          title: 'Лекции В.О.Медведева по обобщенным функциям'
+          children:                      
+            - file: book/common-theory/generalized-funcs-course/gen-funcs-course.md  
+
     - file: book/about.md
       title: "Кто мы?"
 # jupyter book toc documentation: https://jupyterbook.org/stable/authoring/table-of-contents/
