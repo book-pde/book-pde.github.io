@@ -55,6 +55,8 @@ authors:
 [Функция Грина для волнового уравнения](/book/common-theory/green-functions-wave.md)
 — функции Грина для уравнений с производными по времени.
 
+[Обобщённые функции](/book/common-theory/generalized-functions-common/summary.md) - теория кратко.
+
 ## Часть 2. Лекции Джованни Беллеттини (ICTP Mathematics)
 
 [Метод характеристик для уравнений 1-го порядка](/book/lectures/characteristics-method/summary.md)
